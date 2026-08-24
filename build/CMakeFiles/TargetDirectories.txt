@@ -1,0 +1,3 @@
+/Users/madelinerogers/Desktop/my_video_game/GardenWitch/build/CMakeFiles/BaseP2.dir
+/Users/madelinerogers/Desktop/my_video_game/GardenWitch/build/CMakeFiles/edit_cache.dir
+/Users/madelinerogers/Desktop/my_video_game/GardenWitch/build/CMakeFiles/rebuild_cache.dir
